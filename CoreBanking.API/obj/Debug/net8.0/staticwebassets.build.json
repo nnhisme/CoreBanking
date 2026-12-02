@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "lY8a1nHYQ+qJYKkqyP9DUP6DnoYgLfEUzfGDqvRmJRE=",
+  "Source": "CoreBanking.API",
+  "BasePath": "_content/CoreBanking.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

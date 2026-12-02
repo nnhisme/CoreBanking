@@ -1,0 +1,12 @@
+D:\Nguyen_Nhut_Hao\HCJP\Hoc_C#\Khoa_ASP_NET\CoreBanking\CoreBanking\CoreBanking.ServiceDefaults\bin\Debug\net8.0\CoreBanking.ServiceDefaults.deps.json
+D:\Nguyen_Nhut_Hao\HCJP\Hoc_C#\Khoa_ASP_NET\CoreBanking\CoreBanking\CoreBanking.ServiceDefaults\bin\Debug\net8.0\CoreBanking.ServiceDefaults.dll
+D:\Nguyen_Nhut_Hao\HCJP\Hoc_C#\Khoa_ASP_NET\CoreBanking\CoreBanking\CoreBanking.ServiceDefaults\bin\Debug\net8.0\CoreBanking.ServiceDefaults.pdb
+D:\Nguyen_Nhut_Hao\HCJP\Hoc_C#\Khoa_ASP_NET\CoreBanking\CoreBanking\CoreBanking.ServiceDefaults\obj\Debug\net8.0\CoreBanking.ServiceDefaults.csproj.AssemblyReference.cache
+D:\Nguyen_Nhut_Hao\HCJP\Hoc_C#\Khoa_ASP_NET\CoreBanking\CoreBanking\CoreBanking.ServiceDefaults\obj\Debug\net8.0\CoreBanking.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nguyen_Nhut_Hao\HCJP\Hoc_C#\Khoa_ASP_NET\CoreBanking\CoreBanking\CoreBanking.ServiceDefaults\obj\Debug\net8.0\CoreBanking.ServiceDefaults.AssemblyInfoInputs.cache
+D:\Nguyen_Nhut_Hao\HCJP\Hoc_C#\Khoa_ASP_NET\CoreBanking\CoreBanking\CoreBanking.ServiceDefaults\obj\Debug\net8.0\CoreBanking.ServiceDefaults.AssemblyInfo.cs
+D:\Nguyen_Nhut_Hao\HCJP\Hoc_C#\Khoa_ASP_NET\CoreBanking\CoreBanking\CoreBanking.ServiceDefaults\obj\Debug\net8.0\CoreBanking.ServiceDefaults.csproj.CoreCompileInputs.cache
+D:\Nguyen_Nhut_Hao\HCJP\Hoc_C#\Khoa_ASP_NET\CoreBanking\CoreBanking\CoreBanking.ServiceDefaults\obj\Debug\net8.0\CoreBanking.ServiceDefaults.dll
+D:\Nguyen_Nhut_Hao\HCJP\Hoc_C#\Khoa_ASP_NET\CoreBanking\CoreBanking\CoreBanking.ServiceDefaults\obj\Debug\net8.0\refint\CoreBanking.ServiceDefaults.dll
+D:\Nguyen_Nhut_Hao\HCJP\Hoc_C#\Khoa_ASP_NET\CoreBanking\CoreBanking\CoreBanking.ServiceDefaults\obj\Debug\net8.0\CoreBanking.ServiceDefaults.pdb
+D:\Nguyen_Nhut_Hao\HCJP\Hoc_C#\Khoa_ASP_NET\CoreBanking\CoreBanking\CoreBanking.ServiceDefaults\obj\Debug\net8.0\ref\CoreBanking.ServiceDefaults.dll

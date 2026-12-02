@@ -1,0 +1,167 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking.MigrationService\\CoreBanking.MigrationService.csproj": {}
+  },
+  "projects": {
+    "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking.MigrationService\\CoreBanking.MigrationService.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking.MigrationService\\CoreBanking.MigrationService.csproj",
+        "projectName": "CoreBanking.MigrationService",
+        "projectPath": "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking.MigrationService\\CoreBanking.MigrationService.csproj",
+        "packagesPath": "C:\\Users\\Tram\\.nuget\\packages\\",
+        "outputPath": "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking.MigrationService\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Tram\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking\\CoreBanking.ServiceDefaults\\CoreBanking.ServiceDefaults.csproj": {
+                "projectPath": "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking\\CoreBanking.ServiceDefaults\\CoreBanking.ServiceDefaults.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking\\CoreBanking.ServiceDefaults\\CoreBanking.ServiceDefaults.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking\\CoreBanking.ServiceDefaults\\CoreBanking.ServiceDefaults.csproj",
+        "projectName": "CoreBanking.ServiceDefaults",
+        "projectPath": "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking\\CoreBanking.ServiceDefaults\\CoreBanking.ServiceDefaults.csproj",
+        "packagesPath": "C:\\Users\\Tram\\.nuget\\packages\\",
+        "outputPath": "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking\\CoreBanking.ServiceDefaults\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Tram\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Http.Resilience": {
+              "target": "Package",
+              "version": "[8.10.0, )"
+            },
+            "Microsoft.Extensions.ServiceDiscovery": {
+              "target": "Package",
+              "version": "[8.2.2, )"
+            },
+            "OpenTelemetry.Exporter.OpenTelemetryProtocol": {
+              "target": "Package",
+              "version": "[1.9.0, )"
+            },
+            "OpenTelemetry.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[1.9.0, )"
+            },
+            "OpenTelemetry.Instrumentation.AspNetCore": {
+              "target": "Package",
+              "version": "[1.9.0, )"
+            },
+            "OpenTelemetry.Instrumentation.Http": {
+              "target": "Package",
+              "version": "[1.9.0, )"
+            },
+            "OpenTelemetry.Instrumentation.Runtime": {
+              "target": "Package",
+              "version": "[1.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
