@@ -15,7 +15,9 @@ var postgres = builder.AddPostgres("postgres")
 var coreBakingDb = postgres.AddDatabase("corebanking-db", "corebanking");
 
 var migrationService = builder.AddProject<Projects.CoreBanking_MigrationService>(
-    "corebanking-migrationservice");
+    "corebanking-migrationservice")
+    .WithReference(coreBakingDb);
+    // .WaitFor(coreBakingDb);
 
 var api = builder.AddProject<Projects.CoreBanking_API>(
     "corebanking-api"
