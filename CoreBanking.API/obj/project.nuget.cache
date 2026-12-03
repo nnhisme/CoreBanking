@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "7ov2SFVhSLU=",
+  "dgSpecHash": "bvpOMFFtiec=",
   "success": true,
   "projectFilePath": "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking.API\\CoreBanking.API.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\Tram\\.nuget\\packages\\asp.versioning.abstractions\\8.1.0\\asp.versioning.abstractions.8.1.0.nupkg.sha512",
+    "C:\\Users\\Tram\\.nuget\\packages\\asp.versioning.http\\8.1.1\\asp.versioning.http.8.1.1.nupkg.sha512",
     "C:\\Users\\Tram\\.nuget\\packages\\google.protobuf\\3.22.5\\google.protobuf.3.22.5.nupkg.sha512",
     "C:\\Users\\Tram\\.nuget\\packages\\grpc.core.api\\2.52.0\\grpc.core.api.2.52.0.nupkg.sha512",
     "C:\\Users\\Tram\\.nuget\\packages\\grpc.net.client\\2.52.0\\grpc.net.client.2.52.0.nupkg.sha512",

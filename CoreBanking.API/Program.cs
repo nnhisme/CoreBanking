@@ -1,12 +1,6 @@
-
 var builder = WebApplication.CreateBuilder(args);
 
-// Add Aspire Service Defaults
-builder.AddServiceDefaults();
-
-// Add services to the container.
-builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+builder.AddApplicationServices();
 
 var app = builder.Build();
 
@@ -18,6 +12,8 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+app.MapCoreBankingApi();
 
 // Map Aspire default endpoints
 app.MapDefaultEndpoints();
