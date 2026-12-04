@@ -28,7 +28,7 @@ public static class CoreBankingApi
     }
 
     #region Transaction Endpoints
-    private static async Task<Results<Ok<TransferRequest>, BadRequest>> TransferFunds(
+    public static async Task<Results<Ok<TransferRequest>, BadRequest>> TransferFunds(
         [AsParameters] CoreBankingServices coreBakingServices,
         [AsParameters] TransferRequest request,
         Guid id)
@@ -108,7 +108,7 @@ public static class CoreBankingApi
         }
     }
 
-    private static async Task<Results<Ok<Account>, BadRequest>> DepositToAccount(
+    public static async Task<Results<Ok<Account>, BadRequest>> DepositToAccount(
         [AsParameters] CoreBankingServices coreBakingServices,
         [AsParameters] DepositionRequest request,
         Guid id)
@@ -156,7 +156,7 @@ public static class CoreBankingApi
         return TypedResults.Ok(account);
     }
 
-    private static async Task<Results<Ok<Account>, BadRequest>> WithdrawFromAccount(
+    public static async Task<Results<Ok<Account>, BadRequest>> WithdrawFromAccount(
         [AsParameters] CoreBankingServices coreBakingServices,
         [AsParameters] WithdrawalRequest request,
         Guid id)
@@ -212,7 +212,7 @@ public static class CoreBankingApi
     #endregion
 
     #region Account Endpoints
-    private static async Task<Results<Ok<Account>, BadRequest>> CreateAccount(
+    public static async Task<Results<Ok<Account>, BadRequest>> CreateAccount(
         [AsParameters] CoreBankingServices coreBakingServices,
         Account account)
     {
@@ -240,14 +240,14 @@ public static class CoreBankingApi
         return TypedResults.Ok(account);
     }
 
-    private static string GenerateAccountNumber()
+    public static string GenerateAccountNumber()
     {
         // Generate a random 10-digit account number
         var random = new Random();
         return random.Next(1000000000, int.MaxValue).ToString("D10");
     }
 
-    private static async Task<Ok<PaginationResponse<Account>>> GetAccounts(
+    public static async Task<Ok<PaginationResponse<Account>>> GetAccounts(
         [AsParameters] CoreBankingServices coreBakingServices,
         [AsParameters] PaginationRequest paginationRequest,
         Guid? customerId = null
@@ -276,7 +276,7 @@ public static class CoreBankingApi
     #endregion
 
     #region Customer Endpoints
-    private static async Task<Results<Ok<Customer>, BadRequest>> CreateCustomer([AsParameters] CoreBankingServices coreBakingServices, HttpContext context, Customer customer)
+    public static async Task<Results<Ok<Customer>, BadRequest>> CreateCustomer([AsParameters] CoreBankingServices coreBakingServices, Customer customer)
     {
         if (string.IsNullOrEmpty(customer.Name))
         {
@@ -305,7 +305,7 @@ public static class CoreBankingApi
         return TypedResults.Ok(customer);
     }
 
-    private static async Task<Ok<PaginationResponse<Customer>>> GetCustomers(
+    public static async Task<Ok<PaginationResponse<Customer>>> GetCustomers(
         [AsParameters] CoreBankingServices coreBakingServices,
         [AsParameters] PaginationRequest paginationRequest)
     {
