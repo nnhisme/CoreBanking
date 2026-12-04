@@ -1,4 +1,6 @@
 using Asp.Versioning;
+using CoreBanking.Infrastructure.Data;
+using Microsoft.EntityFrameworkCore;
 
 namespace CoreBanking.API.Bootstrapping;
 
@@ -23,6 +25,11 @@ public static class ApplicationServiceExtensions
                 new HeaderApiVersionReader("X-Version"),
                 new MediaTypeApiVersionReader("ver"));
             options.ReportApiVersions = true;
+        });
+
+        builder.AddNpgsqlDbContext<CoreBankingDbContext>("corebanking-db", configureDbContextOptions: options =>
+        {
+            options.UseNpgsql(builder => builder.MigrationsAssembly(typeof(CoreBankingDbContext).Assembly.FullName));
         });
 
         return builder;

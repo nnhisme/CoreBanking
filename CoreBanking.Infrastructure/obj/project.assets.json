@@ -3515,6 +3515,7 @@
     "net10.0": [
       "Aspire.Npgsql.EntityFrameworkCore.PostgreSQL >= 13.6.5",
       "Microsoft.EntityFrameworkCore >= 10.0.15",
+      "Microsoft.EntityFrameworkCore.Design >= 10.0.15",
       "Microsoft.EntityFrameworkCore.Tools >= 10.0.15"
     ]
   },
@@ -3568,6 +3569,12 @@
             "version": "[13.6.5, )"
           },
           "Microsoft.EntityFrameworkCore": {
+            "target": "Package",
+            "version": "[10.0.15, )"
+          },
+          "Microsoft.EntityFrameworkCore.Design": {
+            "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+            "suppressParent": "All",
             "target": "Package",
             "version": "[10.0.15, )"
           },

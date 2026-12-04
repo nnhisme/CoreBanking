@@ -1,6 +1,6 @@
 @CoreBanking.API_HostAddress = http://localhost:5168
 
-GET {{CoreBanking.API_HostAddress}}/weatherforecast/
+GET {{CoreBanking.API_HostAddress}}/api/v1/corebanking/customers
 Accept: application/json
 
 ###
