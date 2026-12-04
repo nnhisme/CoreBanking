@@ -16,9 +16,10 @@ public static class CoreBankingApi
             .HasApiVersion(1, 0);
 
         v1.MapGet("/customers", GetCustomers);
+        v1.MapGet("/customers/{id:guid}", GetCustomerById);
         v1.MapPost("/customers", CreateCustomer);
 
-        v1.MapGet("/accounts", GetAccounts);
+        v1.MapGet("/accounts/{customerId:guid?}", GetAccounts);
         v1.MapPost("/accounts", CreateAccount);
         v1.MapPut("/accounts/{id:guid}/deposit", DepositToAccount);
         v1.MapPut("/accounts/{id:guid}/withdraw", WithdrawFromAccount);
@@ -26,6 +27,8 @@ public static class CoreBankingApi
 
         return builder;
     }
+
+
 
     #region Transaction Endpoints
     public static async Task<Results<Ok<TransferRequest>, BadRequest>> TransferFunds(
@@ -321,6 +324,18 @@ public static class CoreBankingApi
             paginationRequest.PageSize,
             totalCount,
             customers));
+    }
+
+    private static async Task<Results<Ok<Customer>, NotFound>> GetCustomerById(Guid id, [AsParameters] CoreBankingServices coreBakingServices)
+    {
+        var customer = await coreBakingServices.DbContext.Customers.FindAsync(id);
+        if (customer == null)
+        {
+            coreBakingServices.Logger.LogWarning("Customer with ID: {CustomerId} not found.", id);
+            return TypedResults.NotFound();
+        }
+
+        return TypedResults.Ok(customer);
     }
     #endregion
 }

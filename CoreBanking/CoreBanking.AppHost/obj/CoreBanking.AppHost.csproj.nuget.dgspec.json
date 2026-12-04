@@ -27,6 +27,9 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
+              "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking.Infrastructure\\CoreBanking.Infrastructure.csproj": {
+                "projectPath": "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking.Infrastructure\\CoreBanking.Infrastructure.csproj"
+              },
               "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking\\CoreBanking.ServiceDefaults\\CoreBanking.ServiceDefaults.csproj": {
                 "projectPath": "D:\\Nguyen_Nhut_Hao\\HCJP\\Hoc_C#\\Khoa_ASP_NET\\CoreBanking\\CoreBanking\\CoreBanking.ServiceDefaults\\CoreBanking.ServiceDefaults.csproj"
               }
@@ -52,7 +55,7 @@
           "dependencies": {
             "Asp.Versioning.Http": {
               "target": "Package",
-              "version": "[8.1.1, )"
+              "version": "[10.0.0, )"
             },
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
@@ -60,7 +63,7 @@
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
-              "version": "[6.6.2, )"
+              "version": "[10.1.4, )"
             }
           },
           "imports": [
@@ -547,6 +550,12 @@
               "version": "[13.6.5, )"
             },
             "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[10.0.15, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
               "target": "Package",
               "version": "[10.0.15, )"
             },
